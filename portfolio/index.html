@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Aiswarya Madhu</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Aiswarya Madhu</h1>
+    <p>Computer Science Student | Web Developer</p>
+
+    <!-- Social Icons -->
+    <div class="social-links">
+      <a href="https://github.com/Aiswarya814" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/aiswaryamadhu123/" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+
+    <!-- Resume Button -->
+    <a href="resume.pdf" download class="resume-btn">
+      <i class="fa fa-download"></i> Download Resume
+    </a>
+  </header>
+
+  <main class="container">
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science student interested in web development and
+        building scalable, user-friendly applications.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>C</li>
+        <li>Java</li>
+        <li>Python</li>
+        <li>Problem solving skill</li>
+        <li>good communication skill</li>
+        <li>Leadership Quality</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Portfolio Website</h3>
+          <p>Professional responsive portfolio.</p>
+        </div>
+        <div class="project">
+          <h3>Eye Blink Detection For Virtual Cursor</h3>
+          <p>Eye Blink Detection for Virtual Cursor is a computer vision–based system that tracks eye blinks in real time to control and navigate a cursor without using physical input devices.</p>
+        </div>
+        <div class="project">
+          <h3>AI Based Text-to_Animated Video Generation With Voice Narration</h3>
+          <p>An AI system that converts text input into animated videos with automatic voice narration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="msg"></p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
